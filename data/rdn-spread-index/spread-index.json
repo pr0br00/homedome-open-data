@@ -17,17 +17,17 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "coverage": {
    "from": "2025-01-01",
-   "to": "2026-11-30",
-   "days": 699
+   "to": "2026-12-07",
+   "days": 706
   }
  },
  "summary": {
-  "avgSpread": 9751,
+  "avgSpread": 9741,
   "medianSpread": 9200,
   "maxSpread": 14990,
   "maxSpreadDate": "2026-04-27",
-  "avgNetSpread": 5123,
-  "profitableDays": 692,
+  "avgNetSpread": 5108,
+  "profitableDays": 698,
   "profitableShare": 99,
   "cheapestPrice": 10.0,
   "cheapestDate": "2025-09-06"
@@ -35,12 +35,12 @@
  "seasonal": [
   {
    "season": "Зима",
-   "days": 149,
+   "days": 156,
    "typicalMinHour": 4,
    "typicalMaxHour": 18,
-   "avgSpread": 7794,
-   "avgMin": 3762,
-   "avgMax": 11556
+   "avgSpread": 7836,
+   "avgMin": 3873,
+   "avgMax": 11709
   },
   {
    "season": "Весна",
@@ -415,6 +415,21 @@
    "medianMaxHour": 17,
    "profitableDays": 30,
    "profitableShare": 100
+  },
+  {
+   "month": "2026-12",
+   "monthName": "Грудень",
+   "days": 7,
+   "avgSpread": 8725,
+   "medianSpread": 8890,
+   "maxSpread": 10701,
+   "minSpread": 5000,
+   "avgNetSpread": 3579,
+   "typicalMinHour": 5,
+   "medianMinHour": 5,
+   "medianMaxHour": 20,
+   "profitableDays": 6,
+   "profitableShare": 86
   }
  ],
  "minHourDistribution": [
@@ -432,11 +447,11 @@
   },
   {
    "hour": 4,
-   "days": 116
+   "days": 117
   },
   {
    "hour": 5,
-   "days": 35
+   "days": 38
   },
   {
    "hour": 6,
@@ -460,11 +475,11 @@
   },
   {
    "hour": 12,
-   "days": 99
+   "days": 101
   },
   {
    "hour": 13,
-   "days": 173
+   "days": 174
   },
   {
    "hour": 14,
@@ -7477,6 +7492,76 @@
    "minHour": 5,
    "maxHour": 20,
    "avg": 8821.8
+  },
+  {
+   "date": "2026-12-01",
+   "min": 4820.0,
+   "max": 14977.31,
+   "spread": 10157.3,
+   "netSpread": 5007.7,
+   "minHour": 12,
+   "maxHour": 21,
+   "avg": 9074.1
+  },
+  {
+   "date": "2026-12-02",
+   "min": 5470.0,
+   "max": 14975.36,
+   "spread": 9505.4,
+   "netSpread": 4356.1,
+   "minHour": 4,
+   "maxHour": 21,
+   "avg": 10937.1
+  },
+  {
+   "date": "2026-12-03",
+   "min": 5999.0,
+   "max": 14837.9,
+   "spread": 8838.9,
+   "netSpread": 3710.2,
+   "minHour": 13,
+   "maxHour": 9,
+   "avg": 10009.8
+  },
+  {
+   "date": "2026-12-04",
+   "min": 6100.0,
+   "max": 14990.54,
+   "spread": 8890.5,
+   "netSpread": 3739.0,
+   "minHour": 5,
+   "maxHour": 8,
+   "avg": 11985.4
+  },
+  {
+   "date": "2026-12-05",
+   "min": 4198.99,
+   "max": 14900.0,
+   "spread": 10701.0,
+   "netSpread": 5563.0,
+   "minHour": 5,
+   "maxHour": 20,
+   "avg": 10899.1
+  },
+  {
+   "date": "2026-12-06",
+   "min": 7000.0,
+   "max": 14979.15,
+   "spread": 7979.1,
+   "netSpread": 2829.3,
+   "minHour": 12,
+   "maxHour": 22,
+   "avg": 10623.0
+  },
+  {
+   "date": "2026-12-07",
+   "min": 10000.0,
+   "max": 15000.0,
+   "spread": 5000.0,
+   "netSpread": -153.0,
+   "minHour": 5,
+   "maxHour": 8,
+   "avg": 14146.6
   }
  ]
 }
